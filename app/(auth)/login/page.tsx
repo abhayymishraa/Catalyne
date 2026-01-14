@@ -45,10 +45,6 @@ export default function LoginPage() {
 
     return (
         <div className="min-h-screen bg-[#1a1a1a] flex flex-col">
-            {/* Header */}
-            <div className="p-6">
-                <span className="text-gray-400 text-sm">auth page</span>
-            </div>
 
             {/* Main Content */}
             <div className="flex-1 flex items-center justify-center px-4 pb-12">
